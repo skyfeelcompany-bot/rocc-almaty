@@ -1,0 +1,73 @@
+{
+  "common": {
+    "churchName": "Resurrection of Christ Church (ROCC)",
+    "churchAbbr": "ROCC"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "live": "Live Stream",
+    "ministries": "Ministries",
+    "announcements": "Announcements",
+    "contacts": "Contacts"
+  },
+  "hero": {
+    "title": "Resurrection of Christ Church",
+    "subtitle": "ROCC strives for the welfare of Almaty through the Gospel of Jesus Christ.",
+    "watchLive": "Watch Live"
+  },
+  "about": {
+    "title": "About ROCC",
+    "vision": "Leading people to faith in Christ, to maturity in Christ, and to service for Christ.",
+    "values": "Our values: Sincerity, Simplicity, Bible Study."
+  },
+  "ministries": {
+    "title": "Our Ministries",
+    "smallGroups": "Small Groups",
+    "smallGroupsDesc": "Midweek fellowship, prayer, and Word study.",
+    "youth": "Youth",
+    "youthDesc": "Meetings for students and young professionals.",
+    "kids": "Kids",
+    "kidsDesc": "Sunday school during the main service."
+  },
+  "live": {
+    "title": "Live Stream",
+    "donate": "Donate",
+    "prayer": "Leave a Prayer Request"
+  },
+  "announcements": {
+    "title": "Announcements"
+  },
+  "contacts": {
+    "title": "Contacts",
+    "whatsapp": "Write on WhatsApp",
+    "address": "157a Abay Ave, Almaty, Kazakhstan",
+    "schedule": "Sunday, 10:00 AM & 11:45 AM",
+    "form": {
+      "name": "Name",
+      "contactInfo": "Phone / Email",
+      "topic": "Topic",
+      "topicOptions": {
+        "more": "Learn more",
+        "prayer": "Prayer request",
+        "smallGroup": "Join a small group"
+      },
+      "message": "Message",
+      "submit": "Submit",
+      "success": "Message sent successfully!",
+      "error": "Error sending message."
+    }
+  },
+  "footer": {
+    "mission": "Faith. Maturity. Service.",
+    "rights": "All rights reserved."
+  },
+  "donation": {
+    "title": "Donation",
+    "kaspi": "Kaspi QR",
+    "bank": "Bank Details",
+    "kaspiDesc": "Scan the QR code or transfer to +7 (777) 000-00-00",
+    "bankDesc": "IBAN: KZ000000000000000000\nBIC: XXXXXXXX",
+    "quote": "«Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver.» (2 Cor. 9:7)"
+  }
+}
